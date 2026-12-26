@@ -1,0 +1,13 @@
+{
+  "itemGroup.thedivisiongear_mod": "Example Mod Tab",
+  "block.thedivisiongear_mod.example_block": "Example Block",
+  "item.thedivisiongear_mod.example_item": "Example Item",
+
+  "thedivisiongear_mod.configuration.title": "TheDivisionGear Mod Configs",
+  "thedivisiongear_mod.configuration.section.thedivisiongear_mod.common.toml": "TheDivisionGear Mod Configs",
+  "thedivisiongear_mod.configuration.section.thedivisiongear_mod.common.toml.title": "TheDivisionGear Mod Configs",
+  "thedivisiongear_mod.configuration.items": "Item List",
+  "thedivisiongear_mod.configuration.logDirtBlock": "Log Dirt Block",
+  "thedivisiongear_mod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "thedivisiongear_mod.configuration.magicNumber": "Magic Number"
+}
